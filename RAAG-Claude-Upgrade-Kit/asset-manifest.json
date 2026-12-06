@@ -1,0 +1,208 @@
+{
+  "production_image_count": 13,
+  "new_image_count": 8,
+  "reused_image_count": 5,
+  "reference_image_count": 4,
+  "base_project": "User-uploaded original 2D RAAG-React-Store-Complete.zip; not modified.",
+  "variant_order": [
+    "mitti",
+    "gulab",
+    "khus"
+  ],
+  "settle_target": "khus / third collection card",
+  "assets": [
+    {
+      "id": "gulab-moment",
+      "path": "assets/editorial/gulab-moment.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "WEBP",
+      "has_transparency": false,
+      "alpha_extrema": null,
+      "origin": "new built-in image generation",
+      "use": "Wear Your Mood / A softer kind of bold editorial.",
+      "bytes": 332506,
+      "sha256": "c6fb58160a611be9799f4a0424092c92d0a8208a586524a7266a54ab6afb314a"
+    },
+    {
+      "id": "khus-moment",
+      "path": "assets/editorial/khus-moment.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "WEBP",
+      "has_transparency": false,
+      "alpha_extrema": null,
+      "origin": "new built-in image generation",
+      "use": "Wear Your Mood / Find your ground editorial.",
+      "bytes": 407368,
+      "sha256": "504ce6259f77226c9e60c876c85a15ccdb55830a3dda5501f3c0593046273624"
+    },
+    {
+      "id": "mitti-moment",
+      "path": "assets/editorial/mitti-moment.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "WEBP",
+      "has_transparency": false,
+      "alpha_extrema": null,
+      "origin": "new built-in image generation",
+      "use": "Wear Your Mood / After the rain editorial.",
+      "bytes": 250712,
+      "sha256": "68945cc21727f825bcb59f8c74e25a3c40e0455b1536fd0e7eaee202a7faac40"
+    },
+    {
+      "id": "ritual",
+      "path": "assets/editorial/ritual.webp",
+      "width": 1400,
+      "height": 933,
+      "format": "WEBP",
+      "has_transparency": false,
+      "alpha_extrema": null,
+      "origin": "existing uploaded 2D project",
+      "use": "Existing universal wrist application editorial.",
+      "bytes": 107788,
+      "sha256": "283efd6ddd66343c78b04f4fc8acfcefa9702fdcb8c95bb1e314b095fe83d470"
+    },
+    {
+      "id": "story",
+      "path": "assets/editorial/story.webp",
+      "width": 1400,
+      "height": 933,
+      "format": "WEBP",
+      "has_transparency": false,
+      "alpha_extrema": null,
+      "origin": "existing uploaded 2D project",
+      "use": "Existing clay/rose/root brand still life.",
+      "bytes": 265596,
+      "sha256": "b6cf4c0db8c78a0072327b3cc0d94f6dd3f026330a09a18b935b6e6c6981e790"
+    },
+    {
+      "id": "amber-oil",
+      "path": "assets/ingredients/amber-oil.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "has_transparency": true,
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "origin": "new built-in image generation",
+      "use": "Oil format decorative cutout.",
+      "bytes": 1463221,
+      "sha256": "d60223d607f2d48df33853c81ae75fd57f05e186afccbf72ec18ad1ab4fc5631"
+    },
+    {
+      "id": "rose-petals",
+      "path": "assets/ingredients/rose-petals.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "has_transparency": true,
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "origin": "new built-in image generation",
+      "use": "Gulab decorative rose/petals composition; one combined cutout.",
+      "bytes": 2434201,
+      "sha256": "2f2a7e593050eeaf683805c65014c93be571259a72035e98c59612c714360b7c"
+    },
+    {
+      "id": "vetiver-roots",
+      "path": "assets/ingredients/vetiver-roots.png",
+      "width": 1182,
+      "height": 1330,
+      "format": "PNG",
+      "has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "origin": "new built-in image generation",
+      "use": "Root-themed notes and Khus decorative cutout.",
+      "bytes": 1898074,
+      "sha256": "fcbba7cd06d875e20374aa765b457182509265d1d16f0b4e4032c78581528da2"
+    },
+    {
+      "id": "wet-clay",
+      "path": "assets/ingredients/wet-clay.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "has_transparency": true,
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "origin": "new built-in image generation",
+      "use": "Mitti notes / rain on warm clay decorative cutout.",
+      "bytes": 2156722,
+      "sha256": "381fe8044587f8457ee091e049da54c5790e0cbeb4523f2e3aaf246d83fd5455"
+    },
+    {
+      "id": "gulab",
+      "path": "assets/products/gulab.webp",
+      "width": 682,
+      "height": 1100,
+      "format": "WEBP",
+      "has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "origin": "existing uploaded 2D project",
+      "use": "Canonical 02 / Gulab bottle; second scent beat.",
+      "bytes": 130460,
+      "sha256": "2dade2a73fd54a0e3e4198a1870b096241b0ca71782b7d9efd16a0eaf9ae0497"
+    },
+    {
+      "id": "khus",
+      "path": "assets/products/khus.webp",
+      "width": 679,
+      "height": 1100,
+      "format": "WEBP",
+      "has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "origin": "existing uploaded 2D project",
+      "use": "Canonical 03 / Khus bottle; third scent beat and third collection settle target.",
+      "bytes": 131026,
+      "sha256": "694dafaceca7d2941e1b74ad2fbe9617ea2edc1dc69508df3caae05d7b125933"
+    },
+    {
+      "id": "mitti",
+      "path": "assets/products/mitti.webp",
+      "width": 681,
+      "height": 1100,
+      "format": "WEBP",
+      "has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "origin": "existing uploaded 2D project",
+      "use": "Canonical 01 / Mitti bottle; hero and first scent beat.",
+      "bytes": 174166,
+      "sha256": "d5ae1ee90244647e7ea3c5123c69a2f72b8553e02ee4e4973a49dd2d9d0c098c"
+    },
+    {
+      "id": "terracotta-plinth",
+      "path": "assets/props/terracotta-plinth.png",
+      "width": 1774,
+      "height": 887,
+      "format": "PNG",
+      "has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "origin": "new built-in image generation",
+      "use": "Empty product display platform; scale under bottle.",
+      "bytes": 1847786,
+      "sha256": "e8afc10c6ed30227e44e6656fc7968bcf924fd7d37de316bf205a6a1f653b57b"
+    }
+  ]
+}
